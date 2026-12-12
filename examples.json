@@ -1,0 +1,80 @@
+[
+  {
+    "id": "01",
+    "text": "她在银行柜台办完手续就出发了。",
+    "targets": [
+      {
+        "index": 3,
+        "word": "银行",
+        "pinyin": "háng",
+        "numbered": "hang2"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "text": "过了这座桥，我们就能继续前行。",
+    "targets": [
+      {
+        "index": 13,
+        "word": "前行",
+        "pinyin": "xíng",
+        "numbered": "xing2"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "text": "他把结果重新算了一遍。",
+    "targets": [
+      {
+        "index": 4,
+        "word": "重新",
+        "pinyin": "chóng",
+        "numbered": "chong2"
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "text": "雨停以后，箱子还是很重。",
+    "targets": [
+      {
+        "index": 10,
+        "word": "很重",
+        "pinyin": "zhòng",
+        "numbered": "zhong4"
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "text": "孩子们在音乐课上学会了一首新歌。",
+    "targets": [
+      {
+        "index": 5,
+        "word": "音乐",
+        "pinyin": "yuè",
+        "numbered": "yue4"
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "text": "她听见熟悉的音乐，心里很快乐。",
+    "targets": [
+      {
+        "index": 7,
+        "word": "音乐",
+        "pinyin": "yuè",
+        "numbered": "yue4"
+      },
+      {
+        "index": 13,
+        "word": "快乐",
+        "pinyin": "lè",
+        "numbered": "le4"
+      }
+    ]
+  }
+]

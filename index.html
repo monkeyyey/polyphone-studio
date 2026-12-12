@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f6ff">
+  <title>Polyphone Studio</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./studio.js"></script>
+</head>
+<body>
+  <header class="brand"><span class="mark" aria-hidden="true">▂▅▇▅▂</span> Polyphone Studio</header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <h1>How did the model say it?</h1>
+      <p>Compare how Qwen3-TTS and CosyVoice 3 read Mandarin characters with multiple pronunciations. Listen to an example, write down what you hear, then reveal the expected Pinyin.</p>
+    </section>
+    <div class="workspace">
+      <section class="panel clips" aria-labelledby="examples-title">
+        <h2 id="examples-title">Examples</h2>
+        <ol id="examples" aria-label="Mandarin sentences"></ol>
+      </section>
+      <section class="panel review" aria-labelledby="listen-title">
+        <div class="heading">
+          <h2 id="listen-title">Listen and score</h2>
+          <span id="clip-number" class="chip"></span>
+        </div>
+        <fieldset id="models">
+          <legend>Audio generator</legend>
+          <label><input name="model" value="qwen3-tts" type="radio" checked><span>Qwen3-TTS</span></label>
+          <label><input name="model" value="cosyvoice3" type="radio"><span>CosyVoice 3</span></label>
+        </fieldset>
+        <p id="sentence" lang="zh-Hans"></p>
+        <audio id="audio" controls preload="metadata" aria-label="Generated Mandarin speech"></audio>
+        <section id="targets" aria-label="Target readings"></section>
+        <div class="save-row">
+          <button id="save" type="button" disabled>Save readings</button>
+          <p id="status" role="status" aria-live="polite">Loading examples…</p>
+        </div>
+      </section>
+    </div>
+    <p class="fine-print">This demo uses pre-generated audio. Saved readings stay in this browser.</p>
+  </main>
+</body>
+</html>
