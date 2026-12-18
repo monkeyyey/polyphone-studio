@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f6ff">
+  <title>Polyphone Studio</title>
+  <link rel="stylesheet" href="/static/style.css?v=session-metrics">
+  <script defer src="/static/studio.js?v=session-metrics"></script>
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <span>Polyphone <strong>Studio</strong></span>
+    </div>
+    <nav aria-label="Studio navigation">
+      <button id="new" class="nav-button"><span aria-hidden="true">＋</span>New session</button>
+      <button id="history" class="nav-button"><span aria-hidden="true">≡</span>Session history</button>
+    </nav>
+    <div class="sideinfo"><span class="dot"></span> Local workspace</div>
+  </aside>
+  <main>
+    <header class="breadcrumb"><span>Workspace</span><span aria-hidden="true">/</span><strong id="crumb">Studio</strong></header>
+    <div id="view" tabindex="-1"><p class="loading">Loading studio…</p></div>
+  </main>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
