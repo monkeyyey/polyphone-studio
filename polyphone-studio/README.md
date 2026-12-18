@@ -32,7 +32,7 @@ Double-click **Open Studio.command** in Finder and keep its Terminal window open
 
 The character metrics use each clip’s saved human transcript review when available, and Omni’s transcript otherwise. The session shows how many clips are human-checked so you can distinguish partially reviewed scores.
 
-To use the configured RunPod judge after the Pod has been stopped, start `polyphone-omni-judge` in the RunPod console, then open the Pod's Jupyter terminal and run:
+To use the configured RunPod judge after the Pod has been stopped, start the judge Pod in the RunPod console, then open the Pod's Jupyter terminal and run:
 
 ```sh
 nohup bash /workspace/polyphone-omni/start.sh >>/workspace/polyphone-omni/judge.log 2>&1 </dev/null &
